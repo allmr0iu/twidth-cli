@@ -1,0 +1,13 @@
+[package]
+name = "twidth-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Rachel Walker"]
+description = "Terminal width probe and safe text wrapper"
+license = "MIT"
+
+[[bin]]
+name = "twidth"
+path = "src/main.rs"
+
+[dependencies]
